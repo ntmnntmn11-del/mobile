@@ -662,8 +662,8 @@ class _PantryPageState extends State<PantryPage> {
           !i.name.endsWith('ус'));
   List<String> get suggestions =>
       pantryIngredients.map((i) => i.name).toSet().toList()..sort();
-  List<String> get units =>
-      {'г', 'ш', 'мл', ...pantryIngredients.map((i) => i.unit)}.toList();
+
+       List<String> get units => ['кг', 'ш', 'г', 'мл', 'аяга'];
   void add() {
     if (!form.currentState!.validate()) return;
     final raw = name.text.trim();
