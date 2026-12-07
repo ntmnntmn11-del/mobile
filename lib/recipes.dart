@@ -52,7 +52,7 @@ const _doughIngredients = <Ingredient>[
 ];
 
 const recipes = <Recipe>[
-  Recipe('tsuivan','Цуйван','Монгол',45,'Tsuivan.jpg',[
+  Recipe('tsuivan','Цуйван','Монгол',25-30,'Tsuivan.jpg',[
     Ingredient('Хонины мах',200,'г'),Ingredient('Гурил',300,'г'),
     Ingredient('Байцаа, лууван',350,'г'),Ingredient('Сонгино',1,'ш'),
     Ingredient('Сармис',2,'ш'),Ingredient('Гурил зуурах ус',200,'мл'),
@@ -64,7 +64,7 @@ const recipes = <Recipe>[
     photoAsset:'assets/images/user-tsuivan.png',photoCredit:'Хэрэглэгчийн өгсөн зураг',
     sourceName:'MongolFood',recipeSource:'$_mongol/tsuivan.html',basePortions:3,
     note:'$_portionEstimate Хуурахад 2–4 хоолны халбага ус нэмнэ; жигнэх үед ногооны өндрийн гуравны хоёр хүртэл ус нэмнэ.'),
-  Recipe('buuz','Бууз','Монгол',50,'Buuz.jpg',_doughIngredients,
+  Recipe('buuz','Бууз','Монгол',25,'Buuz.jpg',_doughIngredients,
     ['Гурилаа зуураад 15 минут амраана.',
       'Мах, сонгино, сармисаа хольж шанзны ус, амтлагчаа нэмнэ.',
       'Гурилаа тасалж элдээд шанзаа хийж чимхэнэ.',
