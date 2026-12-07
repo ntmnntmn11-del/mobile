@@ -52,7 +52,7 @@ const _doughIngredients = <Ingredient>[
 ];
 
 const recipes = <Recipe>[
-  Recipe('tsuivan','Цуйван','Монгол',25-30,'Tsuivan.jpg',[
+  Recipe('tsuivan','Цуйван','Монгол',25,'Tsuivan.jpg',[
     Ingredient('Хонины мах',200,'г'),Ingredient('Гурил',300,'г'),
     Ingredient('Байцаа, лууван',350,'г'),Ingredient('Сонгино',1,'ш'),
     Ingredient('Сармис',2,'ш'),Ingredient('Гурил зуурах ус',200,'мл'),
@@ -93,7 +93,7 @@ const recipes = <Recipe>[
     basePortions:3,photoAsset:'assets/images/guriltai-shul.png',
     photoCredit:'Хэрэглэгчийн өгсөн зураг',
     note:'Эх жор порц, шөлний усны хэмжээ заагаагүй. Бүтэн орцыг харуулав.'),
-  Recipe('khuushuur','Хуушуур','Монгол',45,'MongolianKhuushuur.JPG',[
+  Recipe('khuushuur','Хуушуур','Монгол',5,'MongolianKhuushuur.JPG',[
     ..._doughIngredients,_oil],
     ['Гурилаа зуураад амраана.',
       'Мах, сонгино, сармисаа хольж шанзны ус, амтлагчаа нэмнэ.',
